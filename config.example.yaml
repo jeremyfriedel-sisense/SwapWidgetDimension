@@ -1,0 +1,35 @@
+# Copy this file to config.yaml and fill in real values:
+#
+#   cp config.example.yaml config.yaml
+#
+# config.yaml contains a real credential once filled in. Never send it to
+# anyone else or commit it to source control. When sharing this tool with
+# someone else, share this file (config.example.yaml), not a filled-in
+# config.yaml.
+
+sisense:
+  domain: https://your-instance.sisense.com
+  token: YOUR_API_TOKEN_HERE   # Admin > REST API > v1.0 > GET /authentication/tokens/api
+  is_ssl: true
+
+widget:
+  dashboard_id: YOUR_DASHBOARD_ID
+  widget_id: YOUR_WIDGET_ID
+
+  # Leave unset (the default) to auto-detect: the script tries without
+  # admin access first, then retries with admin access only if that fails.
+  # Set explicitly only to skip that auto-detection: true if this token's
+  # user does not own the widget, false if adminAccess is rejected by this
+  # instance regardless of ownership. See the module docstring's note on
+  # fetch_widget() for details.
+  # admin_access: true
+
+dimension:
+  # The metadata.panels entry to change. "categories" is a bar chart's
+  # category axis; "values" is its measures. Defaults to "categories" if
+  # left unset.
+  # panel: categories
+
+  table: Commerce
+  column: Region
+  title: Region

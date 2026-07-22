@@ -1,0 +1,5 @@
+# Python 3.10+
+# get_widget_by_id, update_widget, and find_widgets_by_type are not yet in the
+# pySisense release on PyPI. Install from the dev branch until they are.
+pysisense @ git+https://github.com/sisense/pysisense.git@dev
+PyYAML
